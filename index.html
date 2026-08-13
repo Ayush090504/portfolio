@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Ayush Kumar Sinha, an aspiring software developer.">
+    <title>Ayush Kumar Sinha | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+    <div class="page-glow glow-one"></div>
+    <div class="page-glow glow-two"></div>
+
+    <header class="navbar container">
+        <a class="brand" href="#home" aria-label="Ayush Kumar Sinha home">AKS<span>.</span></a>
+        <nav aria-label="Primary navigation">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#achievements">Achievements</a>
+            <a class="nav-contact" href="#contact">Let's talk <span>↗</span></a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero container" id="home">
+            <div class="hero-copy reveal">
+                <p class="eyebrow"><span></span> Available for opportunities</p>
+                <h1>Building digital<br>experiences with <em>purpose.</em></h1>
+                <p class="intro">Hi, I’m <strong>Ayush Kumar Sinha</strong> — an aspiring software developer with a curiosity for solving problems and creating thoughtful web experiences.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#projects">Explore my work <span>↓</span></a>
+                    <a class="text-link" href="#contact">Get in touch <span>→</span></a>
+                </div>
+            </div>
+            <div class="hero-visual reveal delay-one">
+                <div class="orbit orbit-large"></div>
+                <div class="orbit orbit-small"></div>
+                <div class="photo-frame">
+                    <img src="image/ChatGPT%20Image%20Aug%205%2C%202026%2C%2001_29_01%20PM.png" alt="Ayush Kumar Sinha">
+                </div>
+                <div class="status-card"><span class="status-dot"></span><div><small>Currently</small><strong>Learning & building</strong></div></div>
+                <div class="spark spark-one">✦</div><div class="spark spark-two">✦</div>
+            </div>
+            <a class="scroll-note" href="#about"><span></span> Scroll to discover</a>
+        </section>
+
+        <section class="about section container" id="about">
+            <p class="section-number">01 / ABOUT ME</p>
+            <div class="about-grid">
+                <h2>Driven by ideas,<br><em>grounded in craft.</em></h2>
+                <div class="about-text">
+                    <p>I enjoy turning ideas into clean, useful, and engaging digital products. With a growing foundation in full-stack development, I’m constantly learning, experimenting, and improving my craft.</p>
+                    <p>My goal is simple: write thoughtful code and create experiences that people genuinely enjoy using.</p>
+                    <a class="text-link" href="#contact">More about me <span>→</span></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="skills-section" id="skills">
+            <div class="section container">
+                <p class="section-number">02 / TOOLKIT</p>
+                <div class="skills-heading"><h2>Technical<br><em>toolkit.</em></h2><p>From data-driven models to local AI systems, I build practical solutions across the machine-learning workflow.</p></div>
+                <div class="skills-grid">
+                    <article class="skill-card"><span class="skill-icon">01</span><h3>Programming &amp; Data</h3><p>Python · SQL · Java · C++</p><p>Pandas · NumPy · Power BI · Matplotlib · EDA</p></article>
+                    <article class="skill-card"><span class="skill-icon">02</span><h3>Machine Learning</h3><p>Scikit-learn · TensorFlow · PyTorch · Keras</p><p>Random Forest · XGBoost · Feature Engineering · Tuning</p></article>
+                    <article class="skill-card"><span class="skill-icon">03</span><h3>NLP &amp; LLMs</h3><p>Transformers · LDA · Sentiment Analysis · Prompt Engineering</p><p>MySQL · MongoDB · ChromaDB · FastAPI · Git</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects section container" id="projects">
+            <p class="section-number">03 / SELECTED WORK</p>
+            <div class="project-header"><h2>Things I’ve<br><em>been building.</em></h2><a class="text-link" href="#contact">View more work <span>→</span></a></div>
+            <div class="project-grid">
+                <article class="project-card project-one"><div class="project-art"><span>85%</span><i></i><b></b></div><div class="project-info"><p>MACHINE LEARNING</p><h3>Customer Churn Rate Prediction</h3><span>Random Forest · XGBoost · Python · Scikit-learn</span><ul><li>Built an end-to-end pipeline on 50,000+ customer records, engineering 20+ features.</li><li>Raised AUC from 0.72 to 0.85, with 85% accuracy and 0.83 F1-score.</li><li>Reduced prediction error by 22% to support proactive retention.</li></ul></div></article>
+                <article class="project-card project-two"><div class="project-art"><span>NLP</span><div class="bars"><i></i><i></i><i></i></div></div><div class="project-info"><p>NATURAL LANGUAGE PROCESSING</p><h3>EcoNLP – News2Policy</h3><span>NLP · Transformers · BeautifulSoup · Topic Modelling</span><ul><li>Processed 10,000+ news articles using LDA and sentiment analysis.</li><li>Surfaced discourse patterns with 78% topic coherence.</li><li>Turned insights into policy recommendations across five climate categories.</li></ul></div></article>
+                <article class="project-card project-three"><div class="project-art"><span>AI</span><div class="terminal-lines"><i></i><i></i><i></i></div></div><div class="project-info"><p>LOCAL-FIRST AI</p><h3>AIPROS – Local-First AI Productivity Assistant</h3><span>LLMs · ChromaDB · FastAPI · Python</span><ul><li>Created a local-first assistant with on-device LLM inference and vector memory.</li><li>Supports app/file control, email, WhatsApp, web search, and meeting summaries.</li><li>Packaged as a standalone Windows app with an optional Android LAN connector.</li></ul></div></article>
+            </div>
+        </section>
+
+        <section class="achievements section container" id="achievements">
+            <p class="section-number">04 / ACHIEVEMENTS</p>
+            <div class="achievement-card"><div class="achievement-mark">✦</div><div><p class="achievement-label">RESEARCH &amp; PUBLICATIONS <span>ACCEPTED</span></p><h2>IEEE Conference Paper — <em>AIPROS: Architecture &amp; Performance Evaluation</em></h2><ul><li>Authored and published a peer-reviewed paper on AIPROS system architecture, automation design, and performance evaluation.</li><li>Conducted a literature survey across 30+ prior works and designed reproducible experiments with consistent results across five test runs.</li></ul></div></div>
+        </section>
+
+        <section class="contact" id="contact">
+            <div class="container contact-inner"><p class="section-number">05 / CONTACT</p><h2>Let’s make something<br><em>meaningful together.</em></h2><a class="contact-email" href="mailto:ayushsnh2004@gmail.com">ayushsnh2004@gmail.com <span>↗</span></a><p class="contact-note">Open to learning, collaboration, and new opportunities.</p></div>
+        </section>
+    </main>
+    <footer class="container"><span>© 2026 Ayush Kumar Sinha</span><a href="#home">Back to top ↑</a></footer>
+</body>
+</html>
